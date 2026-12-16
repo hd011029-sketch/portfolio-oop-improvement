@@ -1,5 +1,9 @@
 # 객체지향 프로그래밍을 적용한 개인 포트폴리오 개선
 
+🌐 **Live Demo:** [개선된 포트폴리오 웹사이트 바로가기](https://hd011029-sketch.github.io/portfolio-oop-improvement/)
+
+GitHub Pages를 통해 배포한 웹사이트입니다. 브라우저에서 프로젝트 목록과 상세 보기 기능을 직접 확인할 수 있습니다.
+
 ## 1. 개선 개요
 
 기존에 제작한 개인 포트폴리오 웹사이트의 JavaScript 코드를 객체지향 프로그래밍(OOP) 방식으로 개선하였다.
