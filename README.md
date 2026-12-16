@@ -85,6 +85,9 @@ Project 생성자에서 제목, 설명, 주요 기능, 기술 스택의 필수 �
 | Project가 아닌 객체 등록 | 오류 발생하도록 구현 |
 
 <img width="637" height="191" alt="image" src="https://github.com/user-attachments/assets/c7a88d10-23f0-4d72-973b-346790768c62" />
+<img width="653" height="120" alt="image" src="https://github.com/user-attachments/assets/873bd0c0-41be-4bc2-b402-8fee814c8602" />
+<img width="647" height="123" alt="image" src="https://github.com/user-attachments/assets/36a723fe-bb88-4af0-84ba-7c4845cd40e7" />
+
 
 
 예상 결과: `프로젝트 제목은 필수입니다.` 오류가 발생하여 잘못된 데이터의 객체 생성을 차단한다.
