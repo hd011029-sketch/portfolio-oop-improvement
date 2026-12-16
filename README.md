@@ -84,17 +84,8 @@ Project 생성자에서 제목, 설명, 주요 기능, 기술 스택의 필수 �
 | 잘못된 인덱스 조회 | null 반환하도록 구현 |
 | Project가 아닌 객체 등록 | 오류 발생하도록 구현 |
 
-예외 상황 테스트 코드:
+<img width="637" height="191" alt="image" src="https://github.com/user-attachments/assets/c7a88d10-23f0-4d72-973b-346790768c62" />
 
-```javascript
-new Project(
-    "PROJECT 04",
-    "",
-    "테스트 설명",
-    ["캐릭터 이동"],
-    ["JavaScript"]
-);
-```
 
 예상 결과: `프로젝트 제목은 필수입니다.` 오류가 발생하여 잘못된 데이터의 객체 생성을 차단한다.
 
