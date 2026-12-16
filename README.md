@@ -84,16 +84,8 @@ Project 생성자에서 제목, 설명, 주요 기능, 기술 스택의 필수 �
 | 잘못된 인덱스 조회 | 존재하지 않는 인덱스 조회 시 null 반환 확인 |
 | Project가 아닌 객체 등록 | 일반 객체 등록 시 오류 발생 확인 |
 
-빈 프로젝트 제목 입력
-<img width="637" height="191" alt="image" src="https://github.com/user-attachments/assets/c7a88d10-23f0-4d72-973b-346790768c62" />
-잘못된 인덱스 조회
-<img width="653" height="120" alt="image" src="https://github.com/user-attachments/assets/873bd0c0-41be-4bc2-b402-8fee814c8602" />
-Project가 아닌 객체 등록
-<img width="647" height="123" alt="image" src="https://github.com/user-attachments/assets/36a723fe-bb88-4af0-84ba-7c4845cd40e7" />
 
 
-
-예상 결과: `프로젝트 제목은 필수입니다.` 오류가 발생하여 잘못된 데이터의 객체 생성을 차단한다.
 
 ## 6. 실행 방법 및 비교 자료
 
