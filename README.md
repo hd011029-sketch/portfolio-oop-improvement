@@ -84,8 +84,11 @@ Project 생성자에서 제목, 설명, 주요 기능, 기술 스택의 필수 �
 | 잘못된 인덱스 조회 | null 반환하도록 구현 |
 | Project가 아닌 객체 등록 | 오류 발생하도록 구현 |
 
+빈 프로젝트 제목 입력
 <img width="637" height="191" alt="image" src="https://github.com/user-attachments/assets/c7a88d10-23f0-4d72-973b-346790768c62" />
+잘못된 인덱스 조회
 <img width="653" height="120" alt="image" src="https://github.com/user-attachments/assets/873bd0c0-41be-4bc2-b402-8fee814c8602" />
+Project가 아닌 객체 등록
 <img width="647" height="123" alt="image" src="https://github.com/user-attachments/assets/36a723fe-bb88-4af0-84ba-7c4845cd40e7" />
 
 
@@ -110,4 +113,20 @@ Project 생성자에서 제목, 설명, 주요 기능, 기술 스택의 필수 �
 
 두 파일을 통해 기존 일반 객체 배열 방식과 객체지향 클래스 구조의 차이를 확인할 수 있다.
 
-GitHub 저장소: [GitHub Repository 주소 입력]
+## 7. 설계의 이점, 비용 및 한계
+
+### 이점
+
+기존에는 프로젝트 데이터 관리와 화면 출력 기능이 하나의 JavaScript 코드에 혼합되어 있었지만, 개선 후에는 Project, ProjectManager, ProjectView로 책임을 분리하였다. 이를 통해 프로젝트 데이터를 추가하거나 수정할 때 화면 출력 코드를 직접 수정할 필요가 줄어들었으며, 각 클래스의 역할을 명확하게 파악할 수 있게 되었다.
+
+또한 생성자에서 필수 정보를 검사하고 private 필드와 Object.freeze()를 활용하여 잘못된 데이터 등록과 무분별한 변경을 방지할 수 있도록 하였다.
+
+### 비용
+
+기존 방식보다 클래스와 메서드가 많아져 코드의 전체 구조를 이해하는 데 시간이 더 필요하다. 작은 규모의 포트폴리오에서는 기존 객체 배열 방식보다 구현이 다소 복잡해질 수 있다.
+
+### 한계 및 향후 개선 방향
+
+현재 searchProjects() 메서드를 구현했지만 실제 웹페이지의 검색 UI와 연결하지는 않았다. 따라서 현재는 프로젝트 상세 정보 표시와 모달 상호작용에 초점을 맞추었다.
+
+향후 검색 기능을 화면에 연결하고, 프로젝트가 많아지더라도 검색과 필터링을 편리하게 사용할 수 있도록 확장할 수 있다.
