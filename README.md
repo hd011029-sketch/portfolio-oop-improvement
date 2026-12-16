@@ -1,8 +1,6 @@
 # 객체지향 프로그래밍을 적용한 개인 포트폴리오 개선
 
-🌐 **Live Demo:** [개선된 포트폴리오 웹사이트 바로가기](https://hd011029-sketch.github.io/portfolio-oop-improvement/)
 
-GitHub Pages를 통해 배포한 웹사이트입니다. 브라우저에서 프로젝트 목록과 상세 보기 기능을 직접 확인할 수 있습니다.
 
 ## 1. 개선 개요
 
@@ -113,6 +111,10 @@ ProjectManager: 프로젝트 등록, 조회 및 관리 담당
 ProjectView: 프로젝트 정보를 화면에 표시하고 모달 및 사용자 이벤트 처리 담당
 
 개선 전 코드는 js/script_original.js에 별도로 보관하여 기존 코드와 개선 코드를 비교할 수 있도록 하였다.
+
+🌐 **Live Demo:** [개선된 포트폴리오 웹사이트 바로가기](https://hd011029-sketch.github.io/portfolio-oop-improvement/)
+
+GitHub Pages를 통해 배포한 웹사이트입니다. 브라우저에서 프로젝트 목록과 상세 보기 기능을 직접 확인할 수 있습니다.
 
 
 ## 7. 설계의 이점, 비용 및 한계
